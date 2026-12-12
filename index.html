@@ -14,7 +14,7 @@
   }
   .card {
     background: #fff; border-radius: 24px; padding: 28px 22px; width: 100%;
-    max-width: 420px; box-shadow: 0 10px 30px rgba(18, 48, 43, .10); text-align: center;
+    max-width: 430px; box-shadow: 0 10px 30px rgba(18, 48, 43, .10); text-align: center;
   }
   .logo { font-size: 52px; line-height: 1; }
   h1 { font-size: 24px; margin: 12px 0 6px; }
@@ -24,8 +24,13 @@
     font-weight: 700; font-size: 17px; padding: 16px; border-radius: 18px;
   }
   .btn:active { background: #0b5c55; }
+  .btn.alt {
+    background: #fff; color: #0f766e; border: 2px solid #0f766e;
+    font-size: 15px; padding: 13px; margin-top: 10px;
+  }
   .meta { color: #4f6e69; font-size: 13px; margin-top: 12px; }
-  ol { text-align: left; font-size: 14px; color: #12302b; padding-left: 20px; margin: 18px 0 0; }
+  h2 { font-size: 15px; margin: 22px 0 8px; text-align: left; }
+  ol { text-align: left; font-size: 14px; color: #12302b; padding-left: 20px; margin: 0; }
   li { margin-bottom: 8px; }
   .note {
     background: #fdebc8; color: #8a4b04; border-radius: 14px;
@@ -38,14 +43,26 @@
     <div class="logo">🌱</div>
     <h1>Ekransız Çocuk 4.12</h1>
     <p class="sub">6 ay – 6 yaş için ekransız etkinlik rehberi</p>
+
     <a class="btn" href="EkransizCocuk-v4.12.apk" download>⬇️ APK indir (18,5 MB)</a>
-    <p class="meta">Sürüm 4.12 · versionCode 13 · Android 7.0+</p>
+    <p class="meta">İmzalı sürüm · versionCode 13 · Android 7.0+</p>
+
+    <a class="btn alt" href="EkransizCocuk-v4.12-debug.apk" download>
+      Eski sürümün üzerine kurmak için (22,4 MB)
+    </a>
+
+    <h2>Kurulum</h2>
     <ol>
       <li>Dosya indikten sonra bildirime dokunun.</li>
       <li>“Bilinmeyen kaynaklara izin ver” sorusunu onaylayın.</li>
-      <li>Daha önce eski sürüm kuruluysa önce kaldırın (imza değişti).</li>
+      <li>“Uygulama yüklenemedi” derse: önce eski Ekransız Çocuk’u kaldırıp tekrar deneyin.</li>
     </ol>
-    <div class="note">Kurulum öncesi uygulamadaki Karne → Yedekleme bölümünden yedek almanız önerilir.</div>
+
+    <div class="note">
+      Üstteki imzalı sürüm, alttaki eski sürümle aynı imzayı taşımaz; üzerine kurmak için
+      <strong>alttaki bağlantıyı</strong> kullanın. Yine de önce Karne → Yedekleme
+      bölümünden yedek almanız önerilir.
+    </div>
   </main>
 </body>
 </html>
